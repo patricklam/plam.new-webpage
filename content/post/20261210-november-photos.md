@@ -184,6 +184,14 @@ Andy and Ngauruhoe; another dawn at TASC.
 </figcaption>
 </figure>
 
+<figure>
+{{< gallery-slider dir="/img/20261210-november-photos/tukino-on-the-mountain" >}}
+<figcaption style="text-align:center">
+Skinning up to the summit plateau; donuts under Tukino; ski rescue operation; single-ski rescue;
+Simon at lunchtime; some turns.
+</figcaption>
+</figure>
+
 # Around Wellington
 
 * [Wellington (38/73), November 2024](https://gallery.patricklam.ca/index.php?/category/2388)
